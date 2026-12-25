@@ -38,6 +38,14 @@ Our design addresses these challenges through a simple and intuitive user experi
 | S3 | Completion notification |
 | S4 | Machine release |
 
+<p align="center">
+  <img src="screens/S1-machine-availability.png" width="23%" alt="Machine Availability">
+  <img src="screens/S2-washing-cycle.png" width="23%" alt="Washing Cycle">
+  <img src="screens/S3-notification.png" width="23%" alt="Completion Notification">
+  <img src="screens/S4-machine-release.png" width="23%" alt="Machine Release">
+</p>
+
+
 ## Tools and Skills
 
 - Figma
