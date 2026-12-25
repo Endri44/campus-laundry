@@ -82,8 +82,8 @@ AI-assisted drafting was used during the design process.
 
 ## Project Links
 
-- Figma Prototype — Coming soon
-- Miro Board — Coming soon
+- Figma Prototype — https://www.figma.com/proto/wlZJft234YU7bazWgekGWn/HCI-Project-%E2%80%93-Campus-Laundry-App?node-id=0-1&t=W3v0aSkR18EF8iDb-1
+- Miro Board — https://miro.com/app/board/uXjVEGQx_DM=/?share_link_id=233353334283
 
 ## Project Status
 
