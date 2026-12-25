@@ -29,6 +29,29 @@ Our design addresses these challenges through a simple and intuitive user experi
 - Interactive prototyping
 - Screen-to-requirement traceability
 
+### User Persona — The Gap Washer
+
+The Gap Washer represents students who fit laundry into short breaks between academic and daily activities.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Endri44/campus-laundry/main/design/persona.png" width="85%" alt="Gap Washer Persona">
+</p>
+
+### User Story Map and MVP
+
+The story map organizes the laundry journey into five activities and prioritizes four essential user stories for the MVP.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Endri44/campus-laundry/main/design/story-map.png" width="95%" alt="User Story Map and MVP">
+</p>
+
+### AI Usage and Research Transparency
+
+AI-assisted drafting was used during the design process. 
+
+[View AI usage disclosure](design/ai-note.png)
+
+
 ## Prototype Screens
 
 | Screen | Functionality |
