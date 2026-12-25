@@ -1,2 +1,67 @@
 # campus-laundry
-Campus laundry management app – Human-Computer Interaction and UX/UI design project using Figma and Miro.
+# Campus Laundry
+
+A student-centered laundry management application designed as part of the Human-Computer Interaction (HCI) course at Constructor University.
+
+## Project Overview
+
+Campus Laundry aims to simplify the campus laundry experience by helping students manage their laundry efficiently alongside their academic and daily responsibilities.
+
+## Problem Statement
+
+Students often face challenges such as unavailable washing machines, unnecessary trips to laundry rooms, and forgotten washing cycles.
+
+Our design addresses these challenges through a simple and intuitive user experience.
+
+## Core Features
+
+- Real-time machine availability concept
+- Washing cycle registration and tracking
+- Cycle completion notifications
+- Machine release confirmation
+
+## Design Process
+
+- User persona development: The Gap Washer
+- User journey and story mapping
+- MVP prioritization
+- UX/UI design
+- Interactive prototyping
+- Screen-to-requirement traceability
+
+## Prototype Screens
+
+| Screen | Functionality |
+|--------|---------------|
+| S1 | Machine availability |
+| S2 | Washing cycle tracking |
+| S3 | Completion notification |
+| S4 | Machine release |
+
+## Tools and Skills
+
+- Figma
+- Miro
+- Human-Computer Interaction
+- UX/UI Design
+- Requirements Analysis
+- Interactive Prototyping
+- Team Collaboration
+
+## Project Links
+
+- Figma Prototype — Coming soon
+- Miro Board — Coming soon
+
+## Project Status
+
+Completed interactive design prototype.
+
+The project focuses on user experience, interface design and usability rather than backend implementation. 
+
+## Academic Context
+
+- University: Constructor University
+- Course: Human-Computer Interaction
+- Year: 2026
+- Team size: 2 members
